@@ -4,9 +4,9 @@ Official implementation: "AudioSet-R: A Refined AudioSet with Multi-Stage LLM La
 If you think this repo is useful to you, please give it to us :star:
 
 ## :loudspeaker: News:
-August 1, 2025: The AudioSet-R paper was accepted by the ACM MM2025 Dataset Track.
+August 1, 2025: The AudioSet-R paper was accepted by the ACM MM2025.
 
-May 31, 2025: We submitted our paper on the AudioSet-R Dataset to the ACM MM2025 Dataset track.
+May 31, 2025: We submitted our paper on the AudioSet-R Dataset to the ACM MM2025.
 
 ## :information_desk_person: Overview:
 
@@ -46,10 +46,11 @@ If you want to perform label prediction on other datasets, please follow the ste
 ## Cites:
 If you found this repo is helpful, please consider citing our papers:
 ```
-@article{sun2025audiosetr,
-  title={AudioSet-R: A Refined AudioSet with Multi-Stage LLM Label Reannotation},
-  author={Yulin Sun and Qisheng Xu and Yi Su and Qian Zhu and Yong Dou and Xinwang Liu and Kele Xu},
-  journal={arXiv preprint arXiv:2508.15429},
+@inproceedings{sun2025audioset,
+  title={Audioset-r: A refined audioset with multi-stage llm label reannotation},
+  author={Sun, Yulin and Xu, Qisheng and Su, Yi and Zhu, Qian and Dou, Yong and Liu, Xinwang and Xu, Kele},
+  booktitle={Proceedings of the 33rd ACM International Conference on Multimedia},
+  pages={13089--13096},
   year={2025}
 }
 ```
